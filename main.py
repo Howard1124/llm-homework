@@ -19,7 +19,7 @@ def generate_news_summary():
     prompt = f"請針對以下新聞內容進行重點摘要，列出 3 個核心要點：\n\n{news_text}"
 
     response = client.models.generate_content_stream(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt
     )
 
